@@ -43,7 +43,8 @@ article{background:white;border-radius:18px;border:1px solid #dededc;overflow:hi
 .art{position:relative;display:block;aspect-ratio:1.82;overflow:hidden;background:#f9dce0}
 .garupa .art{background:#efe2cd}
 .azur .art{background:#c9dced}
-.art img{position:absolute;width:195%;height:auto;left:-47.5%;top:-9%;mix-blend-mode:multiply;transition:transform .32s ease}
+.art img{position:absolute;width:167%;height:auto;left:-33.5%;top:-7%;mix-blend-mode:multiply;transition:transform .32s ease}
+.notes img{transform-origin:50% 18%}
 .garupa img{width:170%;left:-35%;top:-9%}
 .azur img{mix-blend-mode:normal;width:178%;left:-39%;top:-53%}
 .art:hover img{transform:scale(1.04)}
